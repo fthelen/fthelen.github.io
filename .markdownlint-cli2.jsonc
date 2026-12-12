@@ -1,0 +1,16 @@
+// Markdown lint settings for this Jekyll blog.
+// Run locally with: npx markdownlint-cli2
+{
+  "config": {
+    "default": true,
+    // Prose paragraphs are written one per line; don't enforce wrapping.
+    "MD013": false,
+    // Jekyll pages use inline HTML and Liquid.
+    "MD033": false,
+    // Back-to-back quotes are used for dialogue (e.g. User / Claude turns).
+    "MD028": false,
+    // The post layout renders the front matter title as the page's H1.
+    "MD025": { "front_matter_title": "^\\s*title\\s*[:=]" }
+  },
+  "ignores": ["node_modules/**", "_site/**", "vendor/**"]
+}

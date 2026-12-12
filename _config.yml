@@ -18,8 +18,9 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-remote-theme
+  - jekyll-redirect-from
   
 minima:
   skin: dark
-  date_format: "%b-%d-%Y"
+  date_format: "%b %-d, %Y"
   hide_site_feed_link: false
