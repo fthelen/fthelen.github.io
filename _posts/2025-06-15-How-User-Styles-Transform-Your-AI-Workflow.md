@@ -6,8 +6,6 @@ tags: AI Claude OpenAI
 categories: Productivity
 ---
 
-# Mastering Claude: How User Styles Transform Your AI Workflow
-
 I've swapped between Claude and ChatGPT for years. Every time one company releases their new models, I'll switch over to give them a try.
 
 With the update of Sonnet and Opus 4, I may not be switching back to ChatGPT for some time. It's not because the models are better though. No, it's because the interaction with the models is better. How I use these models is a deeply personal thing. I need to be able to understand the relationships of the inputs and the outputs. ChatGPT has obfuscated this ability. Sure, the code blocks and canvas are nice. But you can't turn them off. The constant hurdle I run into with ChatGPT or other models is that they behave based on unknown system prompts. Having used many local models with complete control over the most important resource, Context, I can't help but appreciate this simple option. Claude has the best context window out of the box. And it lets you control those extra features. Turning off artifacts, web search, and the analysis tool are human-centric design choices. These are predictive models—what goes in shapes the output. I get more out of the models, using search and deep research only when I have a quick question.
