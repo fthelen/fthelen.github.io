@@ -1,0 +1,46 @@
+#        .---.
+#       |o _ o|     beep boop, hello crawler.
+#       |  -  |
+#     .-'-----'-.
+#    /|  [===]  |\
+#     |_________|
+#      ||     ||
+#
+# robots.txt for https://francisthelen.io
+# Written to RFC 9309 (the Robots Exclusion Protocol), plus the widely
+# supported Sitemap record. Nothing else, so every compliant crawler reads
+# it the same way.
+#
+# Hello, curious human. This file is a polite request, not a lock.
+# Everything here is public anyway. If you'd like to read along,
+# the feed is at https://francisthelen.io/feed.xml
+
+# ---------------------------------------------------------------------------
+# Layer 1: the core. Search engines and everyone else may crawl the site.
+# A crawler follows only the most specific group that names it, so this
+# group applies to any bot not named in a group below.
+# ---------------------------------------------------------------------------
+User-agent: *
+Allow: /
+
+# ---------------------------------------------------------------------------
+# Layer 2: opt out of AI model training.
+# These tokens are used only to collect training data. Blocking them does
+# not affect Google Search, Bing, Apple search or AI answer engines.
+# AI search and on-demand fetchers (OAI-SearchBot, ChatGPT-User,
+# Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User) are not
+# listed here, so they fall under the * group above and stay allowed.
+# ---------------------------------------------------------------------------
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+Disallow: /
+
+# ---------------------------------------------------------------------------
+# Sitemap: a full URL, outside any group. Built by jekyll-sitemap.
+# ---------------------------------------------------------------------------
+Sitemap: https://francisthelen.io/sitemap.xml
