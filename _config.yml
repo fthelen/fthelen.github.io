@@ -2,19 +2,25 @@ title: "Francis Thelen's Weblog"
 
 author: "Francis Thelen"
 
+url: "https://francisthelen.io"
+baseurl: ""
+
 description: >
   My personal weblog, where I write about my interests, projects, and
   experiences. This is a place for me to share my thoughts and connect with
   others.
 
-remote_theme: jekyll/minima
+# Pinned to a specific commit so upstream changes to minima's master branch
+# can't unexpectedly break the site. Update the hash to pick up new versions.
+remote_theme: jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c
 
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-remote-theme
+  - jekyll-redirect-from
   
 minima:
   skin: dark
-  date_format: "%b-%d-%Y"
+  date_format: "%b %-d, %Y"
   hide_site_feed_link: false
